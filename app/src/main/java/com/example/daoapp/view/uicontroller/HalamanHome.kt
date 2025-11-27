@@ -27,11 +27,11 @@ import androidx.compose.ui.res.dimensionResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextAlign
 import androidx.lifecycle.viewmodel.compose.viewModel
-import com.example.myroomsatu.R
-import com.example.myroomsatu.room.Siswa
-import com.example.myroomsatu.view.route.DestinasiHome
-import com.example.myroomsatu.viewmodel.HomeViewModel
-import com.example.myroomsatu.viewmodel.PenyediaViewModel
+import com.example.daoapp.R
+import com.example.daoapp.room.Siswa
+import com.example.daoapp.view.route.DestinasiHome
+import com.example.daoapp.viewmodel.HomeViewModel
+import com.example.daoapp.viewmodel.PenyediaViewModel
 
 
 @OptIn(ExperimentalMaterial3Api::class)
