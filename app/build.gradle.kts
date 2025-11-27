@@ -1,7 +1,6 @@
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.android)
-    alias(libs.plugins.kotlin.compose)
     alias(libs.plugins.ksp)
 }
 
@@ -38,6 +37,10 @@ android {
     buildFeatures {
         compose = true
     }
+    composeOptions {
+        kotlinCompilerExtensionVersion = "1.5.14"
+    }
+
 }
 
 dependencies {
@@ -50,7 +53,7 @@ dependencies {
     implementation(libs.androidx.ui.graphics)
     implementation(libs.androidx.ui.tooling.preview)
     implementation(libs.androidx.material3)
-    
+
     //icons
     implementation(libs.compose.icons)
 
@@ -64,6 +67,8 @@ dependencies {
 
     //navigasi
     implementation(libs.navigation.compose)
+    implementation(platform(libs.androidx.compose.bom))
+
 
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
