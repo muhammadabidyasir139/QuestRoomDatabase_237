@@ -18,3 +18,12 @@ class EntryViewModel(
                 detailSiswa.alamat.isNotBlank() &&
                 detailSiswa.telpon.isNotBlank()
     }
+
+    fun saveSiswa() {
+        if (validateInput()) {
+            viewModelScope.launch {
+                repositoriSiswa.insertSiswa(uiStateSiswa.detailSiswa.toSiswa())
+            }
+        }
+    }
+}
