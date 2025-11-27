@@ -5,8 +5,8 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.example.myroomsatu.repositori.RepositoriSiswa
-import com.example.myroomsatu.room.Siswa
+import com.example.daoapp.repositori.RepositoriSiswa
+import com.example.daoapp.room.Siswa
 import kotlinx.coroutines.launch
 
 class EntryViewModel(
