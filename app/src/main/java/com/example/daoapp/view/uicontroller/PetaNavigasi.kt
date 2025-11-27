@@ -6,7 +6,9 @@ import androidx.compose.ui.Modifier
 import androidx.navigation.NavHostController
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
-
+import androidx.navigation.compose.rememberNavController
+import com.example.daoapp.view.route.DestinasiEntry
+import com.example.daoapp.view.route.DestinasiHome
 
 @Composable
 fun SiswaApp(
