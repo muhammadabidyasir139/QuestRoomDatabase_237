@@ -1,16 +1,36 @@
 package com.example.daoapp.view.uicontroller
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.*
+import androidx.compose.material3.TopAppBarDefaults
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.res.dimensionResource
+import androidx.compose.ui.text.input.KeyboardType
+import androidx.lifecycle.viewmodel.compose.viewModel
+import com.example.daoapp.R
+import com.example.daoapp.viewmodel.EntryViewModel
+import com.example.daoapp.viewmodel.UIStateSiswa
+import com.example.daoapp.viewmodel.DetailSiswa
+import kotlinx.coroutines.launch
 
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.rememberScrollState
-import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Button
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Scaffold
+import androidx.compose.foundation.text.KeyboardOptions
+import com.example.daoapp.viewmodel.provider.PenyediaViewModel
+
+
+
 
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -27,7 +47,7 @@ fun EntrySiswaScreen(
         modifier = modifier,
         topBar = {
             SiswaTopAppBar(
-                title = stringResource(id = com.example.myroomsatu.view.route.DestinasiEntry.titleRes),
+                title = stringResource(id = com.example.daoapp.view.route.DestinasiEntry.titleRes),
                 canNavigateBack = true,
                 scrollBehavior = scrollBehavior,
                 navigateUp = navigateBack

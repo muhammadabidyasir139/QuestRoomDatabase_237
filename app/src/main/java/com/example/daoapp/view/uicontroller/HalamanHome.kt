@@ -31,7 +31,7 @@ import com.example.daoapp.R
 import com.example.daoapp.room.Siswa
 import com.example.daoapp.view.route.DestinasiHome
 import com.example.daoapp.viewmodel.HomeViewModel
-import com.example.daoapp.viewmodel.PenyediaViewModel
+import com.example.daoapp.viewmodel.provider.PenyediaViewModel
 
 
 @OptIn(ExperimentalMaterial3Api::class)

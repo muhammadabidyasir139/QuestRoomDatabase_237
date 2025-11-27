@@ -1,10 +1,12 @@
-package com.example.daoapp.viewmodel
+package com.example.daoapp.viewmodel.provider
 
 import androidx.lifecycle.ViewModelProvider
 import androidx.lifecycle.viewmodel.CreationExtras
 import androidx.lifecycle.viewmodel.initializer
 import androidx.lifecycle.viewmodel.viewModelFactory
-import com.example.myroomsatu.repositori.AplikasiSiswa
+import com.example.daoapp.viewmodel.EntryViewModel
+import com.example.daoapp.viewmodel.HomeViewModel
+import com.example.daoapp.repositori.AplikasiSiswa
 
 object PenyediaViewModel {
 
