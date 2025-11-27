@@ -7,3 +7,13 @@ class HomeViewModel(
     companion object {
         private const val TIMEOUT_MILLIS = 5_000L
     }
+
+    val homeUiState: StateFlow<HomeUiState> =
+        repositoriSiswa.getAllSiswaStream()
+            .map { HomeUiState(listSiswa = it) }
+            .stateIn(
+                scope = viewModelScope,
+                started = SharingStarted.WhileSubscribed(TIMEOUT_MILLIS),
+                initialValue = HomeUiState()
+            )
+}
