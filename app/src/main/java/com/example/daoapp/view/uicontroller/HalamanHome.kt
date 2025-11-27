@@ -87,3 +87,45 @@ fun ListSiswa(
         }
     }
 }
+
+@Composable
+fun DataSiswa(
+    siswa: Siswa,
+    modifier: Modifier = Modifier
+) {
+    Card(
+        modifier = modifier,
+        elevation = CardDefaults.cardElevation(defaultElevation = 2.dp)
+    ) {
+        Column(
+            modifier = Modifier.padding(all = dimensionResource(id = R.dimen.padding_large)),
+            verticalArrangement = androidx.compose.foundation.layout.Arrangement.spacedBy(
+                space = dimensionResource(id = R.dimen.padding_small)
+            )
+        ) {
+            androidx.compose.foundation.layout.Row(
+                modifier = Modifier.fillMaxSize()
+            ) {
+                Text(
+                    text = siswa.nama,
+                    style = MaterialTheme.typography.titleLarge
+                )
+                androidx.compose.foundation.layout.Spacer(
+                    modifier = Modifier.weight(1f)
+                )
+                Icon(
+                    imageVector = Icons.Default.Phone,
+                    contentDescription = null
+                )
+                Text(
+                    text = siswa.telpon,
+                    style = MaterialTheme.typography.titleMedium
+                )
+            }
+            Text(
+                text = siswa.alamat,
+                style = MaterialTheme.typography.titleMedium
+            )
+        }
+    }
+}
