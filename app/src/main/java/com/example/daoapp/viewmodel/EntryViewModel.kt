@@ -13,3 +13,8 @@ class EntryViewModel(
             isEntryValid = validateInput(detailSiswa)
         )
     }
+    private fun validateInput(detailSiswa: DetailSiswa = uiStateSiswa.detailSiswa): Boolean {
+        return detailSiswa.nama.isNotBlank() &&
+                detailSiswa.alamat.isNotBlank() &&
+                detailSiswa.telpon.isNotBlank()
+    }
