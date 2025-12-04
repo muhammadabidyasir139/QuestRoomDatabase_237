@@ -1,4 +1,4 @@
-package com.example.daoapp.view.uicontroller
+package com.example.daoapp.view
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.foundation.layout.*
@@ -27,6 +27,8 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Scaffold
 import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.ui.graphics.Color
+import com.example.daoapp.view.route.DestinasiEntry
 import com.example.daoapp.viewmodel.provider.PenyediaViewModel
 
 
@@ -47,7 +49,7 @@ fun EntrySiswaScreen(
         modifier = modifier,
         topBar = {
             SiswaTopAppBar(
-                title = stringResource(id = com.example.daoapp.view.route.DestinasiEntry.titleRes),
+                title = stringResource(id = DestinasiEntry.titleRes),
                 canNavigateBack = true,
                 scrollBehavior = scrollBehavior,
                 navigateUp = navigateBack
@@ -79,7 +81,7 @@ fun EntrySiswaBody(
     modifier: Modifier = Modifier
 ) {
     Column(
-        verticalArrangement = androidx.compose.foundation.layout.Arrangement.spacedBy(
+        verticalArrangement = Arrangement.spacedBy(
             space = dimensionResource(id = R.dimen.padding_large)
         ),
         modifier = modifier.padding(all = dimensionResource(id = R.dimen.padding_medium))
@@ -110,7 +112,7 @@ fun FormInputSiswa(
 ) {
     Column(
         modifier = modifier,
-        verticalArrangement = androidx.compose.foundation.layout.Arrangement.spacedBy(
+        verticalArrangement = Arrangement.spacedBy(
             space = dimensionResource(id = R.dimen.padding_small)
         )
     ) {
@@ -150,7 +152,7 @@ fun FormInputSiswa(
         HorizontalDivider(
             modifier = Modifier.padding(bottom = dimensionResource(id = R.dimen.padding_medium)),
             thickness = dimensionResource(id = R.dimen.divider_thickness),
-            color = androidx.compose.ui.graphics.Color.Blue
+            color = Color.Blue
         )
     }
 }

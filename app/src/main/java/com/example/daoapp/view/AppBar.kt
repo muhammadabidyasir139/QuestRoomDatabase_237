@@ -1,4 +1,4 @@
-package com.example.daoapp.view.uicontroller
+package com.example.daoapp.view
 
 import androidx.compose.material3.CenterAlignedTopAppBar
 import androidx.compose.material3.ExperimentalMaterial3Api

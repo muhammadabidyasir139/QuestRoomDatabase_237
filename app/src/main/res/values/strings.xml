@@ -1,5 +1,6 @@
 <resources>
-    <string name="data_siswa">Data Siswa</string>
+    <string name="app_name">Data Siswa</string>
+    <string name="data_siswa">Data data siswa</string>
     <string name="tambah_siswa">Tambah Siswa</string>
     <string name="tidak_ada_data_siswa">Tidak ada data Siswa. Tap + untuk menambah data</string>
     <string name="nama_siswa">Nama Siswa*</string>
